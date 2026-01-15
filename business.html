@@ -1,0 +1,214 @@
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+<body>
+  <header class="navbar">
+  <div class="nav-container">
+    <h1 class="logo">My Business</h1>
+
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+</section>
+<section class="hero">
+  <div class="container hero-content">
+    <div class="hero-text">
+      <h2>We Build Professional Websites</h2>
+      <p>Grow your business with a modern online presence.</p>
+      <button>Get Started</button>
+    </div>
+  </div>
+</section>
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+
+<section class="services">
+  <div class="container services-content">
+    <div class="card">Landing Pages</div>
+    <div class="card">Business Websites</div>
+    <div class="card">Website Fixes</div>
+  </div>
+</section>
+<footer>
+  <p>© 2026 MyBusiness</p>
+</footer>
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ .container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px;
+ 
+}
+.hero {
+  background: #111;
+  color: white; {
+}
+.hero h2 {
+  font-size: 36px;
+}
+.hero p {
+  font-size: 18px;
+  margin-top: 10px;
+} 
+}
+.hero-content {
+  display: flex;
+  align-items: center;
+  min-height: 60vh;
+}
+.services-content {
+  display: flex;
+  gap: 20px;background: #111;
+  color: gray;
+  text-align: center;
+  padding: 20px;
+  justify-content: center;
+  cursor: pointer;
+}
+.card {
+  background: #f1f1f1;
+  padding: 30px;
+  border-radius: 12px;
+  width: 260px;
+  text-align: center;
+   box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+footer {
+  background: #111;
+  color: grey;
+  text-align: center;
+  padding: 20px;
+}
+.navbar {
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+.logo {
+  font-size: 24px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+.navbar {
+  background: #111;
+}
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  color: white;
+  font-size: 24px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #00ffd5;
+}
+.btn {
+  background: #fff;
+  color: #000;
+  padding: 12px 25px;
+  border-radius: 5px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.btn:hover {
+  background: #00ffd5;
+  transform: translateY(-3px);
+}
+.service {
+  background: #f2f2f2;
+  padding: 30px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+html {
+  scroll-behavior: smooth;
+}
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+
+  .services .container {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+.contact {
+  background: #111;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px;
+  margin: 10px auto;
+  display: block;
+}
